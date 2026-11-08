@@ -1,0 +1,19 @@
+{"type":"thread.started","thread_id":"01a1ac5b-3a19-7bb3-be00-736cf1d90cc1"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Code Mode is unavailable because code-mode host is disabled. Code mode will fail closed; enable `features.code_mode_host` and install `codex-code-mode-host`."}}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_1","type":"reasoning","text":"**Designing manual weights**\n**Implementing projected catches**\n**Encoding projected landing**"}}
+{"type":"item.completed","item":{"id":"item_2","type":"reasoning","text":"**Defining paddle catch interval**\n**Deriving folded catch target**"}}
+{"type":"item.completed","item":{"id":"item_3","type":"reasoning","text":"**Deriving dR inequalities**\n**Encoding gated comparators**"}}
+{"type":"item.completed","item":{"id":"item_4","type":"reasoning","text":"**Modeling boundary direction states**\n**Refining horizontal direction inference**\n**Determining ball movement phase**"}}
+{"type":"item.completed","item":{"id":"item_5","type":"reasoning","text":"**Checking paddle interception**\n**Refining paddle targeting**\n**Analyzing bounce cycles**"}}
+{"type":"item.completed","item":{"id":"item_6","type":"reasoning","text":"**Choosing bounce strategy**\n**Refining bounce strategy**\n**Gating random row-eight moves**"}}
+{"type":"item.completed","item":{"id":"item_7","type":"reasoning","text":"**Adding soft-zone constraints**\n**Designing directional gates**\n**Deriving second-layer gates**"}}
+{"type":"item.completed","item":{"id":"item_8","type":"reasoning","text":"**Deriving row8 movement thresholds**\n**Tuning row8 action logits**"}}
+{"type":"item.completed","item":{"id":"item_9","type":"reasoning","text":"**Refining bounce control**\n**Validating bounce catches**"}}
+{"type":"item.completed","item":{"id":"item_10","type":"reasoning","text":"**Tracking ball trajectory**\n**Implementing bounce direction**"}}
+{"type":"item.completed","item":{"id":"item_11","type":"reasoning","text":"**Tuning tanh weight scales**\n**Labeling threshold units**"}}
+{"type":"item.completed","item":{"id":"item_12","type":"reasoning","text":"**Checking comparison signs**"}}
+{"type":"item.completed","item":{"id":"item_13","type":"reasoning","text":"**Refining predictive controller**\n**Checking ascent robustness**"}}
+{"type":"item.completed","item":{"id":"item_14","type":"reasoning","text":"**Modeling launch trajectories**\n**Predicting bounce timing**"}}
+{"type":"error","message":"Selected model is at capacity. Please try a different model."}
+{"type":"turn.failed","error":{"message":"Selected model is at capacity. Please try a different model."}}

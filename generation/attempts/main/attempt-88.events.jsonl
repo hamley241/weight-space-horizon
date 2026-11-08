@@ -1,0 +1,16 @@
+{"type":"thread.started","thread_id":"01a1aca4-e391-7c33-8fa8-a35ab5662d3a"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Code Mode is unavailable because code-mode host is disabled. Code mode will fail closed; enable `features.code_mode_host` and install `codex-code-mode-host`."}}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_1","type":"reasoning","text":"**Designing hand weights**\n**Designing lane hazard logic**\n**Refining collision logic**"}}
+{"type":"item.completed","item":{"id":"item_2","type":"reasoning","text":"**Checking safe lane spacing**\n**Designing hazard-aware inputs**\n**Encoding gold-row direction**"}}
+{"type":"item.completed","item":{"id":"item_3","type":"reasoning","text":"**Exploring target-row utility**\n**Refining gold-row utility**\n**Testing weighted gold-row targeting**"}}
+{"type":"item.completed","item":{"id":"item_4","type":"reasoning","text":"**Designing weighted pursuit signal**\n**Designing row-gated risk units**\n**Encoding player-relative gates**"}}
+{"type":"item.completed","item":{"id":"item_5","type":"reasoning","text":"**Designing hazard encoding**\n**Tuning hazard penalties**"}}
+{"type":"item.completed","item":{"id":"item_6","type":"reasoning","text":"**Designing per-row hazard decoding**\n**Designing hazard-state decoding**\n**Refining per-row gold detection**"}}
+{"type":"item.completed","item":{"id":"item_7","type":"reasoning","text":"**Exploring h2 relay mapping**\n**Testing hazard-gold encoding**\n**Adding upper-median tie-break**"}}
+{"type":"item.completed","item":{"id":"item_8","type":"reasoning","text":"**Tuning row-direction weights**\n**Allocating layer channels**\n**Integrating gold signal relays**"}}
+{"type":"item.completed","item":{"id":"item_9","type":"reasoning","text":"**Optimizing first-layer hazard design**\n**Refining hazard-layer design**\n**Adding row-membership hazard gates**"}}
+{"type":"item.completed","item":{"id":"item_10","type":"reasoning","text":"**Tuning hazard lookahead**\n**Calibrating hazard weights**"}}
+{"type":"item.completed","item":{"id":"item_11","type":"reasoning","text":"**Tuning trail danger thresholds**\n**Tuning danger thresholds**"}}
+{"type":"error","message":"Selected model is at capacity. Please try a different model."}
+{"type":"turn.failed","error":{"message":"Selected model is at capacity. Please try a different model."}}

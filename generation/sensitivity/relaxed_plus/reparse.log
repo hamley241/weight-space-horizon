@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<stdin>", line 39, in <module>
+TypeError: object of type 'int' has no len()
+attempt 13 (breakout): frozen applied 137/155 (skipped 18) -> relaxed applied 155/155, errors 0 []
+attempt 102 (breakout): frozen applied 74/104 (skipped 30) -> relaxed applied 104/104, errors 0 []
+attempt 19 (seaquest): frozen applied 193/194 (skipped 1) -> relaxed applied 194/194, errors 0 []
+Traceback (most recent call last):
+  File "<stdin>", line 28, in <module>
+  File "<repo>/edits_parser.py", line 242, in parse_reply
+    _apply(stmt, tensors)
+  File "<stdin>", line 11, in relaxed_apply
+IndexError: shape mismatch: indexing arrays could not be broadcast together with shapes (5,) (2,) 
+attempt 70 (seaquest): frozen applied 200/222 (skipped 22) -> relaxed applied 222/222, errors 0 []

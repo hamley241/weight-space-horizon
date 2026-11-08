@@ -150,9 +150,11 @@ lengths that this analysis uses.
 
 ### What this does not show
 
-- Anything about the one-shot **generation** method. One network per game was released; 1,000
-  episodes reduce evaluation noise for a fixed artifact and say nothing about typical behaviour,
-  generation success rates, or robustness across prompts, models or replies.
+- Anything about the one-shot **generation** method *from this analysis alone*. One network per game
+  was released; 1,000 episodes reduce evaluation noise for a fixed artifact and say nothing about
+  typical behaviour or generation success rates. That question is the subject of the separate,
+  preregistered generation-reliability study in [`generation/`](generation/) — results in
+  [`generation/RESULTS.md`](generation/RESULTS.md) (300 attempts with the same model and prompts).
 - Matched-horizon PPO comparison at any rung other than 10,000.
 - That reward density is the correct objective.
 - That the published results are in error.

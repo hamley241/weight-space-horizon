@@ -1,0 +1,573 @@
+=== seaquest: 1 new  2026-11-04T16:34:07Z
+attempt-1.npz n=1000 cap10k mean=   19.712 se= 0.6146 mean_len=    874.2 cens@30k=0.000
+=== breakout: 1 new  2026-11-04T17:04:17Z
+attempt-2.npz n=1000 cap10k mean=  456.296 se= 5.2365 mean_len=  18650.7 cens@30k=0.367
+=== asterix: 1 new  2026-11-04T17:05:04Z
+attempt-3.npz n=1000 cap10k mean=   68.127 se= 1.1407 mean_len=   1019.8 cens@30k=0.000
+=== asterix: 1 new  2026-11-04T17:35:13Z
+attempt-4.npz n=1000 cap10k mean=   33.041 se= 0.5866 mean_len=    833.0 cens@30k=0.000
+=== breakout: 1 new  2026-11-04T18:05:21Z
+attempt-6.npz n=1000 cap10k mean=  545.442 se= 8.7721 mean_len=  11904.4 cens@30k=0.119
+=== seaquest: 1 new  2026-11-04T18:05:53Z
+attempt-5.npz n=1000 cap10k mean=   15.198 se= 0.4768 mean_len=   1011.4 cens@30k=0.000
+=== seaquest: 1 new  2026-11-04T18:36:03Z
+attempt-8.npz n=1000 cap10k mean=   12.664 se= 0.3529 mean_len=    831.6 cens@30k=0.000
+=== asterix: 1 new  2026-11-04T18:36:12Z
+attempt-7.npz n=1000 cap10k mean=   38.218 se= 0.5968 mean_len=    843.6 cens@30k=0.000
+=== breakout: 2 new  2026-11-04T19:06:19Z
+attempt-10.npz n=1000 cap10k mean=  384.616 se= 5.8795 mean_len=  23191.6 cens@30k=0.609
+attempt-9.npz n=1000 cap10k mean=  450.436 se= 5.0840 mean_len=  18693.7 cens@30k=0.357
+=== seaquest: 1 new  2026-11-04T19:38:01Z
+attempt-12.npz n=1000 cap10k mean=   23.687 se= 0.6611 mean_len=   1033.9 cens@30k=0.000
+=== asterix: 1 new  2026-11-04T19:38:11Z
+attempt-11.npz n=1000 cap10k mean=   67.956 se= 1.1725 mean_len=   1008.8 cens@30k=0.000
+=== breakout: 1 new  2026-11-04T20:08:19Z
+attempt-13.npz n=1000 cap10k mean=    0.908 se= 0.0348 mean_len=     15.4 cens@30k=0.000
+=== seaquest: 1 new  2026-11-04T20:08:25Z
+attempt-14.npz n=1000 cap10k mean=   23.848 se= 0.7199 mean_len=    769.6 cens@30k=0.000
+=== seaquest: 1 new  2026-11-04T20:38:33Z
+attempt-16.npz n=1000 cap10k mean=   13.192 se= 0.4470 mean_len=    874.4 cens@30k=0.000
+=== asterix: 1 new  2026-11-04T20:38:42Z
+attempt-15.npz n=1000 cap10k mean=   43.166 se= 0.5889 mean_len=    942.7 cens@30k=0.000
+=== breakout: 1 new  2026-11-04T21:08:50Z
+attempt-17.npz n=1000 cap10k mean=  530.396 se= 7.6113 mean_len=  14164.8 cens@30k=0.168
+=== asterix: 1 new  2026-11-04T21:09:27Z
+attempt-18.npz n=1000 cap10k mean=   37.902 se= 0.6703 mean_len=    812.2 cens@30k=0.000
+=== breakout: 1 new  2026-11-04T21:39:35Z
+attempt-21.npz n=1000 cap10k mean=  499.721 se= 5.7731 mean_len=  17902.3 cens@30k=0.316
+=== seaquest: 1 new  2026-11-04T21:40:20Z
+attempt-19.npz n=1000 cap10k mean=    7.684 se= 0.2985 mean_len=    494.2 cens@30k=0.000
+=== asterix: 1 new  2026-11-04T21:40:28Z
+attempt-20.npz n=1000 cap10k mean=   65.939 se= 0.9905 mean_len=    977.0 cens@30k=0.000
+=== breakout: 1 new  2026-11-04T22:10:36Z
+attempt-22.npz n=1000 cap10k mean=  386.748 se= 5.5411 mean_len=  21889.1 cens@30k=0.526
+=== asterix: 1 new  2026-11-04T22:11:29Z
+attempt-23.npz n=1000 cap10k mean=   48.075 se= 1.0479 mean_len=    788.3 cens@30k=0.000
+=== breakout: 1 new  2026-11-04T22:41:37Z
+attempt-25.npz n=1000 cap10k mean=  387.348 se= 7.1870 mean_len=   9186.8 cens@30k=0.051
+=== seaquest: 1 new  2026-11-04T22:42:03Z
+attempt-24.npz n=1000 cap10k mean=   12.942 se= 0.4395 mean_len=    890.6 cens@30k=0.000
+=== asterix: 1 new  2026-11-04T22:42:12Z
+attempt-26.npz n=1000 cap10k mean=   57.222 se= 1.0227 mean_len=    949.7 cens@30k=0.000
+=== breakout: 1 new  2026-11-04T23:12:20Z
+attempt-28.npz n=1000 cap10k mean=  469.011 se= 5.9368 mean_len=  16773.3 cens@30k=0.268
+=== seaquest: 1 new  2026-11-04T23:13:03Z
+attempt-27.npz n=1000 cap10k mean=   16.366 se= 0.5522 mean_len=    668.9 cens@30k=0.000
+=== breakout: 1 new  2026-11-04T23:43:11Z
+attempt-31.npz n=1000 cap10k mean=  487.933 se= 6.4304 mean_len=  16047.8 cens@30k=0.251
+=== seaquest: 1 new  2026-11-04T23:43:53Z
+attempt-29.npz n=1000 cap10k mean=   28.579 se= 0.6170 mean_len=   1750.9 cens@30k=0.000
+=== asterix: 1 new  2026-11-04T23:44:05Z
+attempt-30.npz n=1000 cap10k mean=   71.213 se= 1.1850 mean_len=   1020.7 cens@30k=0.000
+=== seaquest: 1 new  2026-11-05T00:14:14Z
+attempt-33.npz n=1000 cap10k mean=   23.343 se= 0.6905 mean_len=   1018.7 cens@30k=0.000
+=== asterix: 1 new  2026-11-05T00:14:23Z
+attempt-32.npz n=1000 cap10k mean=   62.676 se= 1.2271 mean_len=    973.1 cens@30k=0.000
+=== seaquest: 1 new  2026-11-05T00:44:31Z
+attempt-34.npz n=1000 cap10k mean=    1.909 se= 0.0824 mean_len=    257.1 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T01:14:38Z
+attempt-36.npz n=1000 cap10k mean=  456.124 se= 5.2526 mean_len=  18777.8 cens@30k=0.372
+=== seaquest: 1 new  2026-11-05T01:15:25Z
+attempt-37.npz n=1000 cap10k mean=   39.002 se= 1.0776 mean_len=   1045.7 cens@30k=0.000
+=== asterix: 1 new  2026-11-05T01:15:35Z
+attempt-35.npz n=1000 cap10k mean=   34.173 se= 0.6433 mean_len=    769.8 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T01:45:42Z
+attempt-38.npz n=1000 cap10k mean=  518.877 se= 7.7178 mean_len=  13855.7 cens@30k=0.169
+=== asterix: 1 new  2026-11-05T01:46:19Z
+attempt-39.npz n=1000 cap10k mean=   70.540 se= 1.0686 mean_len=   1012.9 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T02:16:27Z
+attempt-40.npz n=1000 cap10k mean=  455.630 se= 5.1798 mean_len=  18512.3 cens@30k=0.354
+=== seaquest: 1 new  2026-11-05T02:47:14Z
+attempt-41.npz n=1000 cap10k mean=   40.255 se= 0.9474 mean_len=   1639.5 cens@30k=0.000
+=== asterix: 1 new  2026-11-05T02:47:26Z
+attempt-42.npz n=1000 cap10k mean=   72.328 se= 1.0806 mean_len=   1027.0 cens@30k=0.000
+=== seaquest: 1 new  2026-11-05T03:17:34Z
+attempt-43.npz n=1000 cap10k mean=   20.319 se= 0.6849 mean_len=    594.6 cens@30k=0.000
+=== asterix: 1 new  2026-11-05T03:17:42Z
+attempt-44.npz n=1000 cap10k mean=   59.933 se= 0.8802 mean_len=    997.1 cens@30k=0.000
+=== breakout: 2 new  2026-11-05T03:47:50Z
+attempt-45.npz n=1000 cap10k mean=  420.791 se= 6.3023 mean_len=  14007.4 cens@30k=0.169
+attempt-46.npz n=1000 cap10k mean=  505.273 se= 7.7611 mean_len=  13017.5 cens@30k=0.137
+=== seaquest: 1 new  2026-11-05T04:19:00Z
+attempt-48.npz n=1000 cap10k mean=   35.065 se= 0.9466 mean_len=   1212.0 cens@30k=0.000
+=== asterix: 1 new  2026-11-05T04:19:11Z
+attempt-47.npz n=1000 cap10k mean=   61.263 se= 1.1726 mean_len=    975.0 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T04:49:19Z
+attempt-49.npz n=1000 cap10k mean=  440.912 se= 5.8435 mean_len=  15751.3 cens@30k=0.216
+=== seaquest: 1 new  2026-11-05T04:49:59Z
+attempt-50.npz n=1000 cap10k mean=    9.985 se= 0.3528 mean_len=    583.9 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T05:20:07Z
+attempt-52.npz n=1000 cap10k mean=  333.294 se= 6.3223 mean_len=   8343.4 cens@30k=0.024
+=== asterix: 2 new  2026-11-05T05:20:32Z
+attempt-51.npz n=1000 cap10k mean=   61.352 se= 1.0747 mean_len=    923.5 cens@30k=0.000
+attempt-53.npz n=1000 cap10k mean=   67.328 se= 1.0520 mean_len=    999.4 cens@30k=0.000
+=== seaquest: 2 new  2026-11-05T05:50:46Z
+attempt-54.npz n=1000 cap10k mean=    5.023 se= 0.2055 mean_len=    271.9 cens@30k=0.000
+attempt-55.npz n=1000 cap10k mean=   11.257 se= 0.3651 mean_len=    646.2 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T06:20:59Z
+attempt-56.npz n=1000 cap10k mean=  545.442 se= 8.7721 mean_len=  11904.4 cens@30k=0.119
+=== breakout: 1 new  2026-11-05T06:51:31Z
+attempt-58.npz n=1000 cap10k mean=  529.082 se= 7.6166 mean_len=  14086.8 cens@30k=0.163
+=== asterix: 1 new  2026-11-05T06:52:11Z
+attempt-57.npz n=1000 cap10k mean=   50.044 se= 1.0583 mean_len=    987.4 cens@30k=0.000
+=== asterix: 1 new  2026-11-05T07:22:20Z
+attempt-59.npz n=1000 cap10k mean=   81.743 se= 1.4364 mean_len=   1128.7 cens@30k=0.000
+=== seaquest: 1 new  2026-11-05T07:52:29Z
+attempt-60.npz n=1000 cap10k mean=   30.152 se= 0.7504 mean_len=   1625.0 cens@30k=0.000
+=== seaquest: 1 new  2026-11-05T08:22:42Z
+attempt-61.npz n=1000 cap10k mean=   10.660 se= 0.3627 mean_len=    964.2 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T08:52:52Z
+attempt-63.npz n=1000 cap10k mean=  319.372 se= 8.2588 mean_len=   4302.7 cens@30k=0.000
+=== asterix: 1 new  2026-11-05T08:53:08Z
+attempt-62.npz n=1000 cap10k mean=   31.997 se= 0.4493 mean_len=    882.3 cens@30k=0.000
+=== asterix: 1 new  2026-11-05T09:23:17Z
+attempt-64.npz n=1000 cap10k mean=   38.698 se= 0.5259 mean_len=    911.7 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T09:53:26Z
+attempt-66.npz n=1000 cap10k mean=  297.182 se= 6.6078 mean_len=   6411.9 cens@30k=0.006
+=== seaquest: 1 new  2026-11-05T09:53:46Z
+attempt-65.npz n=1000 cap10k mean=   46.108 se= 0.9513 mean_len=   1703.8 cens@30k=0.000
+=== seaquest: 1 new  2026-11-05T10:23:58Z
+attempt-67.npz n=1000 cap10k mean=   38.145 se= 0.9251 mean_len=   1434.3 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T10:54:10Z
+attempt-69.npz n=1000 cap10k mean=  455.654 se= 5.1804 mean_len=  18520.4 cens@30k=0.355
+=== asterix: 1 new  2026-11-05T10:54:57Z
+attempt-68.npz n=1000 cap10k mean=   19.818 se= 0.4960 mean_len=    490.3 cens@30k=0.000
+=== seaquest: 1 new  2026-11-05T11:25:04Z
+attempt-70.npz n=1000 cap10k mean=    8.643 se= 0.2656 mean_len=    285.7 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T11:55:11Z
+attempt-72.npz n=1000 cap10k mean=  519.630 se= 9.4282 mean_len=   9548.8 cens@30k=0.046
+=== asterix: 1 new  2026-11-05T11:55:39Z
+attempt-71.npz n=1000 cap10k mean=   18.205 se= 0.4878 mean_len=    579.5 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T12:25:46Z
+attempt-74.npz n=1000 cap10k mean=  519.630 se= 9.4282 mean_len=   9548.8 cens@30k=0.046
+=== seaquest: 1 new  2026-11-05T12:26:13Z
+attempt-73.npz n=1000 cap10k mean=   11.621 se= 0.3890 mean_len=    873.9 cens@30k=0.000
+=== asterix: 1 new  2026-11-05T12:56:22Z
+attempt-75.npz n=1000 cap10k mean=   82.941 se= 1.5028 mean_len=   1080.0 cens@30k=0.000
+=== seaquest: 1 new  2026-11-05T13:26:31Z
+attempt-76.npz n=1000 cap10k mean=   10.984 se= 0.3332 mean_len=    693.6 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T13:56:39Z
+attempt-77.npz n=1000 cap10k mean=  298.807 se= 5.9468 mean_len=  12397.3 cens@30k=0.142
+=== asterix: 1 new  2026-11-05T13:57:13Z
+attempt-78.npz n=1000 cap10k mean=   61.956 se= 1.0129 mean_len=    958.3 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T14:27:21Z
+attempt-79.npz n=1000 cap10k mean=  538.471 se= 8.2601 mean_len=  12951.9 cens@30k=0.145
+=== seaquest: 1 new  2026-11-05T14:57:56Z
+attempt-81.npz n=1000 cap10k mean=   34.000 se= 0.9096 mean_len=    830.8 cens@30k=0.000
+=== asterix: 1 new  2026-11-05T14:58:05Z
+attempt-80.npz n=1000 cap10k mean=   56.477 se= 0.8837 mean_len=    939.3 cens@30k=0.000
+=== asterix: 1 new  2026-11-05T15:28:13Z
+attempt-82.npz n=1000 cap10k mean=   75.597 se= 1.3115 mean_len=   1060.9 cens@30k=0.000
+=== seaquest: 1 new  2026-11-05T15:58:22Z
+attempt-83.npz n=1000 cap10k mean=   11.578 se= 0.4000 mean_len=    671.8 cens@30k=0.000
+=== seaquest: 1 new  2026-11-05T16:28:30Z
+attempt-85.npz n=1000 cap10k mean=   14.296 se= 0.4636 mean_len=    887.2 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T16:58:40Z
+attempt-86.npz n=1000 cap10k mean=  500.283 se= 5.3914 mean_len=  19764.9 cens@30k=0.408
+=== asterix: 1 new  2026-11-05T16:59:30Z
+attempt-87.npz n=1000 cap10k mean=   32.905 se= 0.8893 mean_len=    622.0 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T17:29:37Z
+attempt-89.npz n=1000 cap10k mean=  373.773 se= 6.1001 mean_len=  11452.7 cens@30k=0.094
+=== seaquest: 1 new  2026-11-05T18:00:09Z
+attempt-90.npz n=1000 cap10k mean=   29.091 se= 0.7595 mean_len=   1577.1 cens@30k=0.000
+=== seaquest: 1 new  2026-11-05T18:30:21Z
+attempt-91.npz n=1000 cap10k mean=   48.777 se= 0.7648 mean_len=   1837.0 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T19:00:34Z
+attempt-92.npz n=1000 cap10k mean=  535.831 se= 9.3587 mean_len=  10198.4 cens@30k=0.061
+=== breakout: 1 new  2026-11-05T19:31:03Z
+attempt-94.npz n=1000 cap10k mean=  482.136 se= 4.6284 mean_len=  21332.2 cens@30k=0.496
+=== asterix: 1 new  2026-11-05T19:32:00Z
+attempt-93.npz n=1000 cap10k mean=   58.042 se= 1.0388 mean_len=    946.6 cens@30k=0.000
+=== seaquest: 1 new  2026-11-05T20:02:09Z
+attempt-95.npz n=1000 cap10k mean=   10.747 se= 0.3925 mean_len=    452.3 cens@30k=0.000
+=== asterix: 1 new  2026-11-05T20:02:16Z
+attempt-96.npz n=1000 cap10k mean=   66.727 se= 1.3089 mean_len=    996.8 cens@30k=0.000
+=== seaquest: 1 new  2026-11-05T20:32:25Z
+attempt-97.npz n=1000 cap10k mean=   44.318 se= 0.9835 mean_len=   1716.6 cens@30k=0.000
+=== asterix: 1 new  2026-11-05T20:32:37Z
+attempt-98.npz n=1000 cap10k mean=   59.048 se= 0.9299 mean_len=    988.4 cens@30k=0.000
+=== breakout: 1 new  2026-11-05T21:02:45Z
+attempt-99.npz n=1000 cap10k mean=  511.174 se= 5.1912 mean_len=  19918.1 cens@30k=0.399
+=== seaquest: 1 new  2026-11-05T21:03:35Z
+attempt-100.npz n=1000 cap10k mean=   24.034 se= 0.7083 mean_len=   1084.7 cens@30k=0.000
+=== asterix: 1 new  2026-11-05T23:30:56Z
+attempt-101.npz n=1000 cap10k mean=   49.500 se= 0.8083 mean_len=    867.1 cens@30k=0.000
+=== breakout: 1 new  2026-11-06T04:02:04Z
+attempt-102.npz n=1000 cap10k mean=    0.000 se= 0.0000 mean_len=      6.0 cens@30k=0.000
+=== seaquest: 1 new  2026-11-06T08:08:59Z
+attempt-104.npz n=1000 cap10k mean=    8.232 se= 0.2750 mean_len=    332.0 cens@30k=0.000
+=== breakout: 1 new  2026-11-06T08:39:07Z
+attempt-105.npz n=1000 cap10k mean=  449.058 se= 5.5823 mean_len=  16992.5 cens@30k=0.282
+=== asterix: 1 new  2026-11-06T08:39:50Z
+attempt-106.npz n=1000 cap10k mean=   60.169 se= 0.9929 mean_len=    986.8 cens@30k=0.000
+=== breakout: 1 new  2026-11-06T09:09:58Z
+attempt-107.npz n=1000 cap10k mean=  522.433 se= 8.8365 mean_len=  11057.3 cens@30k=0.075
+=== breakout: 1 new  2026-11-06T09:40:29Z
+attempt-109.npz n=1000 cap10k mean=  388.381 se= 6.0404 mean_len=  13022.9 cens@30k=0.147
+=== seaquest: 1 new  2026-11-06T09:41:07Z
+attempt-108.npz n=1000 cap10k mean=   42.425 se= 1.1170 mean_len=   1369.3 cens@30k=0.000
+=== seaquest: 1 new  2026-11-06T10:11:18Z
+attempt-110.npz n=1000 cap10k mean=   21.632 se= 0.7170 mean_len=    856.2 cens@30k=0.000
+=== breakout: 1 new  2026-11-06T10:41:27Z
+attempt-112.npz n=1000 cap10k mean=  490.024 se= 5.6905 mean_len=  18161.2 cens@30k=0.330
+=== asterix: 1 new  2026-11-06T10:42:14Z
+attempt-111.npz n=1000 cap10k mean=   68.332 se= 1.0499 mean_len=   1009.9 cens@30k=0.000
+=== seaquest: 1 new  2026-11-06T11:12:22Z
+attempt-113.npz n=1000 cap10k mean=   46.117 se= 0.8765 mean_len=   2015.4 cens@30k=0.000
+=== breakout: 1 new  2026-11-06T11:42:35Z
+attempt-115.npz n=1000 cap10k mean=  505.365 se= 7.7689 mean_len=  13032.2 cens@30k=0.138
+=== asterix: 1 new  2026-11-06T11:43:10Z
+attempt-114.npz n=1000 cap10k mean=   32.993 se= 0.9020 mean_len=    609.1 cens@30k=0.000
+=== seaquest: 1 new  2026-11-06T12:13:18Z
+attempt-116.npz n=1000 cap10k mean=   10.306 se= 0.3332 mean_len=    417.0 cens@30k=0.000
+=== asterix: 1 new  2026-11-06T12:13:25Z
+attempt-117.npz n=1000 cap10k mean=   84.081 se= 1.5154 mean_len=   1122.9 cens@30k=0.000
+=== breakout: 1 new  2026-11-06T12:43:33Z
+attempt-119.npz n=1000 cap10k mean=  555.365 se= 5.7578 mean_len=  19945.0 cens@30k=0.405
+=== seaquest: 1 new  2026-11-06T12:44:23Z
+attempt-118.npz n=1000 cap10k mean=   44.685 se= 0.9626 mean_len=   1785.6 cens@30k=0.000
+=== asterix: 1 new  2026-11-06T13:14:36Z
+attempt-120.npz n=1000 cap10k mean=   72.837 se= 1.2046 mean_len=   1024.6 cens@30k=0.000
+=== seaquest: 1 new  2026-11-06T13:44:44Z
+attempt-121.npz n=1000 cap10k mean=    8.246 se= 0.3009 mean_len=    339.2 cens@30k=0.000
+=== asterix: 1 new  2026-11-06T13:44:51Z
+attempt-122.npz n=1000 cap10k mean=   87.440 se= 1.5636 mean_len=   1208.1 cens@30k=0.000
+=== breakout: 1 new  2026-11-06T14:15:00Z
+attempt-123.npz n=1000 cap10k mean=  344.216 se= 6.3690 mean_len=   9092.9 cens@30k=0.034
+=== seaquest: 1 new  2026-11-06T14:15:26Z
+attempt-124.npz n=1000 cap10k mean=   52.478 se= 0.9822 mean_len=   2076.1 cens@30k=0.000
+=== breakout: 1 new  2026-11-06T14:45:39Z
+attempt-125.npz n=1000 cap10k mean=  443.811 se= 4.6740 mean_len=  19711.0 cens@30k=0.415
+=== asterix: 1 new  2026-11-06T14:46:28Z
+attempt-126.npz n=1000 cap10k mean=   54.304 se= 0.8647 mean_len=    940.4 cens@30k=0.000
+=== seaquest: 1 new  2026-11-06T15:16:36Z
+attempt-127.npz n=1000 cap10k mean=   16.116 se= 0.5731 mean_len=    746.7 cens@30k=0.000
+=== asterix: 1 new  2026-11-06T15:46:45Z
+attempt-128.npz n=1000 cap10k mean=   70.213 se= 1.0932 mean_len=   1022.2 cens@30k=0.000
+=== breakout: 1 new  2026-11-06T16:16:54Z
+attempt-129.npz n=1000 cap10k mean=  160.703 se= 5.1586 mean_len=   2445.3 cens@30k=0.000
+=== seaquest: 1 new  2026-11-06T16:17:05Z
+attempt-130.npz n=1000 cap10k mean=    7.637 se= 0.2613 mean_len=    499.2 cens@30k=0.000
+=== asterix: 1 new  2026-11-06T16:47:12Z
+attempt-131.npz n=1000 cap10k mean=   12.997 se= 0.3305 mean_len=    459.1 cens@30k=0.000
+=== breakout: 2 new  2026-11-06T17:17:19Z
+attempt-132.npz n=1000 cap10k mean=  522.772 se= 7.3345 mean_len=  13956.3 cens@30k=0.160
+attempt-133.npz n=1000 cap10k mean=  503.322 se= 5.2446 mean_len=  19364.8 cens@30k=0.393
+=== seaquest: 1 new  2026-11-06T17:48:42Z
+attempt-135.npz n=1000 cap10k mean=   33.599 se= 0.8210 mean_len=   1552.5 cens@30k=0.000
+=== asterix: 1 new  2026-11-06T17:48:54Z
+attempt-134.npz n=1000 cap10k mean=   62.819 se= 0.7855 mean_len=    965.7 cens@30k=0.000
+=== seaquest: 1 new  2026-11-06T18:19:02Z
+attempt-136.npz n=1000 cap10k mean=   21.514 se= 0.7461 mean_len=    801.0 cens@30k=0.000
+=== breakout: 1 new  2026-11-06T18:49:11Z
+attempt-137.npz n=1000 cap10k mean=  511.051 se= 5.2042 mean_len=  19942.5 cens@30k=0.403
+=== asterix: 1 new  2026-11-06T18:50:02Z
+attempt-138.npz n=1000 cap10k mean=   62.501 se= 1.0890 mean_len=    957.9 cens@30k=0.000
+=== seaquest: 1 new  2026-11-06T19:20:10Z
+attempt-139.npz n=1000 cap10k mean=   38.671 se= 0.8857 mean_len=   1602.8 cens@30k=0.000
+=== asterix: 1 new  2026-11-06T19:20:22Z
+attempt-140.npz n=1000 cap10k mean=   67.686 se= 1.2159 mean_len=   1021.3 cens@30k=0.000
+=== breakout: 2 new  2026-11-06T19:50:30Z
+attempt-141.npz n=1000 cap10k mean=  489.484 se= 4.8088 mean_len=  20877.5 cens@30k=0.458
+attempt-142.npz n=1000 cap10k mean=  408.714 se= 7.0889 mean_len=  10845.7 cens@30k=0.083
+=== seaquest: 1 new  2026-11-06T19:51:49Z
+attempt-143.npz n=1000 cap10k mean=   68.124 se= 1.0776 mean_len=   2168.8 cens@30k=0.000
+=== seaquest: 1 new  2026-11-06T20:22:03Z
+attempt-145.npz n=1000 cap10k mean=   80.984 se= 1.2764 mean_len=   2176.9 cens@30k=0.000
+=== asterix: 1 new  2026-11-06T20:22:17Z
+attempt-144.npz n=1000 cap10k mean=   65.353 se= 1.1548 mean_len=    968.4 cens@30k=0.000
+=== breakout: 2 new  2026-11-06T20:52:25Z
+attempt-146.npz n=1000 cap10k mean=  530.286 se= 7.6061 mean_len=  14146.2 cens@30k=0.167
+attempt-148.npz n=1000 cap10k mean=  491.375 se= 4.9239 mean_len=  20687.4 cens@30k=0.451
+=== asterix: 1 new  2026-11-06T20:53:51Z
+attempt-147.npz n=1000 cap10k mean=   54.886 se= 1.0298 mean_len=    905.6 cens@30k=0.000
+=== seaquest: 1 new  2026-11-06T21:23:59Z
+attempt-149.npz n=1000 cap10k mean=   25.724 se= 0.8091 mean_len=    891.8 cens@30k=0.000
+=== asterix: 2 new  2026-11-06T21:24:08Z
+attempt-150.npz n=1000 cap10k mean=   62.921 se= 1.0380 mean_len=   1010.2 cens@30k=0.000
+attempt-151.npz n=1000 cap10k mean=   67.580 se= 1.0268 mean_len=   1024.3 cens@30k=0.000
+=== breakout: 1 new  2026-11-06T21:54:22Z
+attempt-153.npz n=1000 cap10k mean=  510.837 se= 7.3990 mean_len=  13276.8 cens@30k=0.144
+=== seaquest: 1 new  2026-11-06T21:54:57Z
+attempt-152.npz n=1000 cap10k mean=    3.128 se= 0.1211 mean_len=    240.4 cens@30k=0.000
+=== breakout: 1 new  2026-11-06T22:25:04Z
+attempt-156.npz n=1000 cap10k mean=  494.929 se= 8.5255 mean_len=  10251.4 cens@30k=0.063
+=== seaquest: 1 new  2026-11-06T22:25:32Z
+attempt-154.npz n=1000 cap10k mean=   19.191 se= 0.4602 mean_len=   1461.4 cens@30k=0.000
+=== asterix: 1 new  2026-11-06T22:25:43Z
+attempt-155.npz n=1000 cap10k mean=   38.631 se= 0.9943 mean_len=    665.9 cens@30k=0.000
+=== breakout: 1 new  2026-11-06T22:55:50Z
+attempt-158.npz n=1000 cap10k mean=  448.629 se= 6.6118 mean_len=  12791.4 cens@30k=0.133
+=== asterix: 1 new  2026-11-06T22:56:25Z
+attempt-157.npz n=1000 cap10k mean=   51.877 se= 0.7220 mean_len=   1006.1 cens@30k=0.000
+=== seaquest: 2 new  2026-11-06T23:26:33Z
+attempt-159.npz n=1000 cap10k mean=   25.616 se= 0.7291 mean_len=    969.0 cens@30k=0.000
+attempt-160.npz n=1000 cap10k mean=   37.221 se= 1.0483 mean_len=   1088.4 cens@30k=0.000
+=== breakout: 1 new  2026-11-06T23:56:50Z
+attempt-161.npz n=1000 cap10k mean=  455.779 se= 5.2775 mean_len=  18779.3 cens@30k=0.389
+=== seaquest: 1 new  2026-11-06T23:57:37Z
+attempt-163.npz n=1000 cap10k mean=   21.546 se= 0.7136 mean_len=    879.3 cens@30k=0.000
+=== asterix: 1 new  2026-11-06T23:57:46Z
+attempt-162.npz n=1000 cap10k mean=   66.309 se= 1.0786 mean_len=   1000.9 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T00:27:54Z
+attempt-165.npz n=1000 cap10k mean=  344.785 se= 6.3217 mean_len=   9539.7 cens@30k=0.062
+=== asterix: 2 new  2026-11-07T00:28:21Z
+attempt-164.npz n=1000 cap10k mean=   32.313 se= 0.8488 mean_len=    615.6 cens@30k=0.000
+attempt-166.npz n=1000 cap10k mean=   53.261 se= 1.1352 mean_len=    844.8 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T00:58:33Z
+attempt-167.npz n=1000 cap10k mean=  485.638 se= 6.5464 mean_len=  15729.1 cens@30k=0.224
+=== seaquest: 1 new  2026-11-07T00:59:14Z
+attempt-168.npz n=1000 cap10k mean=   10.255 se= 0.3556 mean_len=    582.0 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T01:29:22Z
+attempt-171.npz n=1000 cap10k mean=  483.466 se= 5.0067 mean_len=  20780.5 cens@30k=0.475
+=== seaquest: 1 new  2026-11-07T01:30:14Z
+attempt-169.npz n=1000 cap10k mean=   18.771 se= 0.5529 mean_len=    668.3 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T01:30:22Z
+attempt-170.npz n=1000 cap10k mean=   83.322 se= 1.4792 mean_len=   1112.4 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T02:00:30Z
+attempt-172.npz n=1000 cap10k mean=  410.341 se= 5.7519 mean_len=  14708.1 cens@30k=0.195
+=== seaquest: 1 new  2026-11-07T02:01:09Z
+attempt-173.npz n=1000 cap10k mean=    9.809 se= 0.2891 mean_len=    400.2 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T02:31:16Z
+attempt-176.npz n=1000 cap10k mean=  428.024 se= 5.4797 mean_len=  16352.9 cens@30k=0.252
+=== asterix: 2 new  2026-11-07T02:31:58Z
+attempt-174.npz n=1000 cap10k mean=   76.399 se= 1.2972 mean_len=   1060.2 cens@30k=0.000
+attempt-175.npz n=1000 cap10k mean=   66.994 se= 1.1075 mean_len=    986.3 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T03:02:12Z
+attempt-179.npz n=1000 cap10k mean=  538.706 se= 7.7698 mean_len=  13219.7 cens@30k=0.138
+=== seaquest: 2 new  2026-11-07T03:02:47Z
+attempt-177.npz n=1000 cap10k mean=   21.833 se= 0.5875 mean_len=   1478.9 cens@30k=0.000
+attempt-178.npz n=1000 cap10k mean=   17.785 se= 0.5965 mean_len=    724.8 cens@30k=0.000
+=== asterix: 2 new  2026-11-07T03:33:04Z
+attempt-180.npz n=1000 cap10k mean=   73.731 se= 1.1966 mean_len=   1033.9 cens@30k=0.000
+attempt-181.npz n=1000 cap10k mean=   71.674 se= 1.2381 mean_len=   1059.4 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T04:03:19Z
+attempt-183.npz n=1000 cap10k mean=  457.245 se= 5.3145 mean_len=  19040.4 cens@30k=0.370
+=== seaquest: 1 new  2026-11-07T04:04:07Z
+attempt-182.npz n=1000 cap10k mean=    3.535 se= 0.1377 mean_len=    235.2 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T04:04:13Z
+attempt-184.npz n=1000 cap10k mean=   70.984 se= 1.1188 mean_len=   1040.3 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T04:34:22Z
+attempt-185.npz n=1000 cap10k mean=  567.981 se= 6.8528 mean_len=  17152.9 cens@30k=0.287
+=== seaquest: 1 new  2026-11-07T04:35:08Z
+attempt-186.npz n=1000 cap10k mean=   18.112 se= 0.6529 mean_len=    928.2 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T05:05:18Z
+attempt-188.npz n=1000 cap10k mean=  558.675 se= 6.3744 mean_len=  18300.3 cens@30k=0.331
+=== seaquest: 1 new  2026-11-07T05:06:04Z
+attempt-187.npz n=1000 cap10k mean=   18.220 se= 0.5570 mean_len=    874.7 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T05:06:13Z
+attempt-189.npz n=1000 cap10k mean=   43.142 se= 0.9452 mean_len=    744.7 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T05:36:20Z
+attempt-191.npz n=1000 cap10k mean=  497.757 se= 5.7679 mean_len=  17721.9 cens@30k=0.320
+=== seaquest: 1 new  2026-11-07T05:37:05Z
+attempt-192.npz n=1000 cap10k mean=   18.418 se= 0.6013 mean_len=    758.9 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T05:37:13Z
+attempt-190.npz n=1000 cap10k mean=   53.037 se= 0.8611 mean_len=    935.1 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T06:07:21Z
+attempt-194.npz n=1000 cap10k mean=  532.670 se= 7.4826 mean_len=  13775.1 cens@30k=0.157
+=== seaquest: 1 new  2026-11-07T06:07:58Z
+attempt-193.npz n=1000 cap10k mean=   26.440 se= 0.7054 mean_len=   1065.4 cens@30k=0.000
+=== seaquest: 1 new  2026-11-07T06:38:07Z
+attempt-197.npz n=1000 cap10k mean=   20.502 se= 0.5672 mean_len=   1296.1 cens@30k=0.000
+=== asterix: 2 new  2026-11-07T06:38:18Z
+attempt-195.npz n=1000 cap10k mean=   87.496 se= 1.6645 mean_len=   1171.8 cens@30k=0.000
+attempt-196.npz n=1000 cap10k mean=   65.852 se= 1.0959 mean_len=   1027.8 cens@30k=0.000
+=== breakout: 2 new  2026-11-07T07:08:33Z
+attempt-198.npz n=1000 cap10k mean=  514.522 se= 5.6871 mean_len=  18568.9 cens@30k=0.350
+attempt-199.npz n=1000 cap10k mean=  502.205 se= 8.9990 mean_len=  10010.0 cens@30k=0.064
+=== seaquest: 1 new  2026-11-07T07:55:01Z
+attempt-201.npz n=1000 cap10k mean=   42.437 se= 0.9658 mean_len=   1688.6 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T07:55:13Z
+attempt-200.npz n=1000 cap10k mean=   79.886 se= 1.3250 mean_len=   1103.2 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T08:25:22Z
+attempt-202.npz n=1000 cap10k mean=  394.992 se= 8.7524 mean_len=   6070.1 cens@30k=0.002
+=== seaquest: 1 new  2026-11-07T08:25:42Z
+attempt-203.npz n=1000 cap10k mean=   17.709 se= 0.4922 mean_len=   1366.7 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T08:25:52Z
+attempt-204.npz n=1000 cap10k mean=   68.055 se= 1.2795 mean_len=    966.8 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T08:56:00Z
+attempt-206.npz n=1000 cap10k mean=  465.011 se= 4.8963 mean_len=  19766.3 cens@30k=0.397
+=== asterix: 1 new  2026-11-07T08:56:53Z
+attempt-205.npz n=1000 cap10k mean=   61.395 se= 1.1993 mean_len=    900.9 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T09:27:01Z
+attempt-208.npz n=1000 cap10k mean=  308.381 se= 6.8738 mean_len=   6264.3 cens@30k=0.014
+=== seaquest: 1 new  2026-11-07T09:27:21Z
+attempt-207.npz n=1000 cap10k mean=   22.801 se= 0.5415 mean_len=   1164.0 cens@30k=0.000
+=== seaquest: 1 new  2026-11-07T09:57:31Z
+attempt-209.npz n=1000 cap10k mean=   37.454 se= 0.7844 mean_len=   1450.0 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T09:57:44Z
+attempt-210.npz n=1000 cap10k mean=   77.184 se= 1.3071 mean_len=   1083.3 cens@30k=0.000
+=== seaquest: 1 new  2026-11-07T10:27:52Z
+attempt-211.npz n=1000 cap10k mean=   23.887 se= 0.7507 mean_len=    848.7 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T10:28:01Z
+attempt-212.npz n=1000 cap10k mean=   50.296 se= 0.9043 mean_len=    863.9 cens@30k=0.000
+=== breakout: 2 new  2026-11-07T10:58:09Z
+attempt-213.npz n=1000 cap10k mean=   92.421 se= 3.1094 mean_len=   1388.6 cens@30k=0.000
+attempt-215.npz n=1000 cap10k mean=  522.433 se= 8.8365 mean_len=  11057.3 cens@30k=0.075
+=== asterix: 1 new  2026-11-07T10:58:47Z
+attempt-214.npz n=1000 cap10k mean=   47.580 se= 0.7819 mean_len=    886.6 cens@30k=0.000
+=== seaquest: 1 new  2026-11-07T11:28:55Z
+attempt-216.npz n=1000 cap10k mean=   36.193 se= 1.0654 mean_len=   1170.8 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T11:59:05Z
+attempt-219.npz n=1000 cap10k mean=  440.799 se= 5.6632 mean_len=  15800.3 cens@30k=0.229
+=== seaquest: 1 new  2026-11-07T11:59:49Z
+attempt-217.npz n=1000 cap10k mean=    5.636 se= 0.1987 mean_len=    298.6 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T11:59:57Z
+attempt-218.npz n=1000 cap10k mean=   80.951 se= 1.3016 mean_len=   1135.6 cens@30k=0.000
+=== seaquest: 1 new  2026-11-07T12:30:06Z
+attempt-221.npz n=1000 cap10k mean=   36.097 se= 1.0177 mean_len=   1210.3 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T12:30:17Z
+attempt-220.npz n=1000 cap10k mean=   75.665 se= 1.4542 mean_len=   1034.9 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T13:00:25Z
+attempt-222.npz n=1000 cap10k mean=  545.443 se= 8.7721 mean_len=  11896.6 cens@30k=0.120
+=== asterix: 1 new  2026-11-07T13:00:58Z
+attempt-223.npz n=1000 cap10k mean=   54.954 se= 0.8705 mean_len=    982.8 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T13:31:06Z
+attempt-224.npz n=1000 cap10k mean=  427.379 se= 7.6656 mean_len=   9368.6 cens@30k=0.039
+=== breakout: 1 new  2026-11-07T14:01:33Z
+attempt-226.npz n=1000 cap10k mean=  147.388 se= 4.6746 mean_len=   2286.0 cens@30k=0.000
+=== seaquest: 1 new  2026-11-07T14:01:44Z
+attempt-225.npz n=1000 cap10k mean=    8.481 se= 0.3195 mean_len=    673.7 cens@30k=0.000
+=== seaquest: 1 new  2026-11-07T14:31:52Z
+attempt-227.npz n=1000 cap10k mean=   16.389 se= 0.4786 mean_len=    670.8 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T14:32:00Z
+attempt-228.npz n=1000 cap10k mean=   51.764 se= 0.9819 mean_len=    887.2 cens@30k=0.000
+=== seaquest: 1 new  2026-11-07T15:02:08Z
+attempt-229.npz n=1000 cap10k mean=   13.773 se= 0.4966 mean_len=    591.7 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T15:02:16Z
+attempt-230.npz n=1000 cap10k mean=   45.150 se= 0.8995 mean_len=    779.8 cens@30k=0.000
+=== breakout: 2 new  2026-11-07T15:32:23Z
+attempt-231.npz n=1000 cap10k mean=  426.015 se= 4.6740 mean_len=  20727.5 cens@30k=0.462
+attempt-233.npz n=1000 cap10k mean=  455.799 se= 5.2777 mean_len=  18815.3 cens@30k=0.391
+=== asterix: 1 new  2026-11-07T15:34:00Z
+attempt-232.npz n=1000 cap10k mean=   69.108 se= 1.2959 mean_len=   1011.5 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T16:04:08Z
+attempt-235.npz n=1000 cap10k mean=  388.915 se= 7.1906 mean_len=   9025.6 cens@30k=0.041
+=== seaquest: 1 new  2026-11-07T16:04:34Z
+attempt-234.npz n=1000 cap10k mean=    1.328 se= 0.0398 mean_len=    168.4 cens@30k=0.000
+=== seaquest: 1 new  2026-11-07T16:34:41Z
+attempt-237.npz n=1000 cap10k mean=    8.419 se= 0.3334 mean_len=    392.2 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T16:34:48Z
+attempt-236.npz n=1000 cap10k mean=   14.569 se= 0.3579 mean_len=    595.6 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T17:04:55Z
+attempt-238.npz n=1000 cap10k mean=  320.908 se= 6.7867 mean_len=   6663.4 cens@30k=0.013
+=== seaquest: 1 new  2026-11-07T17:05:15Z
+attempt-239.npz n=1000 cap10k mean=   15.471 se= 0.5466 mean_len=    749.5 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T17:35:24Z
+attempt-241.npz n=1000 cap10k mean=  557.064 se= 6.4998 mean_len=  18522.3 cens@30k=0.360
+=== seaquest: 1 new  2026-11-07T17:36:11Z
+attempt-242.npz n=1000 cap10k mean=   16.897 se= 0.5891 mean_len=    621.7 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T17:36:18Z
+attempt-240.npz n=1000 cap10k mean=   59.585 se= 0.8991 mean_len=    967.0 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T18:06:26Z
+attempt-243.npz n=1000 cap10k mean=   18.249 se= 0.5514 mean_len=    486.9 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T18:36:36Z
+attempt-246.npz n=1000 cap10k mean=  547.940 se= 9.3948 mean_len=  11071.9 cens@30k=0.081
+=== seaquest: 1 new  2026-11-07T18:37:07Z
+attempt-244.npz n=1000 cap10k mean=   42.920 se= 0.8955 mean_len=   1771.4 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T18:37:19Z
+attempt-245.npz n=1000 cap10k mean=   55.089 se= 1.0348 mean_len=    891.1 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T19:07:27Z
+attempt-248.npz n=1000 cap10k mean=  635.183 se= 7.0873 mean_len=  18360.5 cens@30k=0.340
+=== seaquest: 1 new  2026-11-07T19:08:16Z
+attempt-247.npz n=1000 cap10k mean=   30.615 se= 0.8823 mean_len=   1058.0 cens@30k=0.000
+=== seaquest: 1 new  2026-11-07T19:38:26Z
+attempt-250.npz n=1000 cap10k mean=   32.835 se= 0.8120 mean_len=   1294.2 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T19:38:38Z
+attempt-249.npz n=1000 cap10k mean=   48.857 se= 1.0706 mean_len=    796.5 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T20:08:46Z
+attempt-251.npz n=1000 cap10k mean=  311.155 se= 6.1490 mean_len=   7950.2 cens@30k=0.028
+=== seaquest: 1 new  2026-11-07T20:09:10Z
+attempt-253.npz n=1000 cap10k mean=   11.465 se= 0.4011 mean_len=    699.4 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T20:09:18Z
+attempt-252.npz n=1000 cap10k mean=   83.727 se= 1.4320 mean_len=   1108.2 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T20:39:27Z
+attempt-254.npz n=1000 cap10k mean=  503.322 se= 5.2446 mean_len=  19364.8 cens@30k=0.393
+=== asterix: 1 new  2026-11-07T20:40:18Z
+attempt-255.npz n=1000 cap10k mean=   40.718 se= 1.2280 mean_len=    678.2 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T21:10:26Z
+attempt-258.npz n=1000 cap10k mean=  530.417 se= 7.6100 mean_len=  14149.1 cens@30k=0.167
+=== seaquest: 1 new  2026-11-07T21:11:03Z
+attempt-256.npz n=1000 cap10k mean=   39.813 se= 0.8863 mean_len=   1727.8 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T21:11:15Z
+attempt-257.npz n=1000 cap10k mean=   66.855 se= 0.9589 mean_len=    985.5 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T21:41:23Z
+attempt-260.npz n=1000 cap10k mean=  436.583 se= 5.7497 mean_len=  15527.6 cens@30k=0.217
+=== seaquest: 1 new  2026-11-07T21:42:03Z
+attempt-259.npz n=1000 cap10k mean=    3.961 se= 0.1611 mean_len=    227.2 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T22:12:10Z
+attempt-263.npz n=1000 cap10k mean=  455.431 se= 6.4950 mean_len=  12982.4 cens@30k=0.122
+=== seaquest: 1 new  2026-11-07T22:12:45Z
+attempt-262.npz n=1000 cap10k mean=   52.362 se= 1.3441 mean_len=   1264.2 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T22:12:55Z
+attempt-261.npz n=1000 cap10k mean=   76.382 se= 1.3539 mean_len=   1082.3 cens@30k=0.000
+=== breakout: 1 new  2026-11-07T22:43:03Z
+attempt-265.npz n=1000 cap10k mean=  499.650 se= 5.8914 mean_len=  18598.3 cens@30k=0.359
+=== asterix: 1 new  2026-11-07T22:43:50Z
+attempt-264.npz n=1000 cap10k mean=   51.244 se= 0.6205 mean_len=    922.1 cens@30k=0.000
+=== seaquest: 2 new  2026-11-07T23:13:58Z
+attempt-266.npz n=1000 cap10k mean=   16.266 se= 0.4668 mean_len=    915.3 cens@30k=0.000
+attempt-268.npz n=1000 cap10k mean=   29.612 se= 0.7926 mean_len=   1293.9 cens@30k=0.000
+=== asterix: 1 new  2026-11-07T23:14:16Z
+attempt-267.npz n=1000 cap10k mean=   48.091 se= 0.9596 mean_len=    802.1 cens@30k=0.000
+=== breakout: 2 new  2026-11-07T23:44:23Z
+attempt-270.npz n=1000 cap10k mean=  353.808 se= 6.1735 mean_len=  10193.3 cens@30k=0.080
+attempt-271.npz n=1000 cap10k mean=  325.279 se= 7.8465 mean_len=   5592.1 cens@30k=0.005
+=== asterix: 1 new  2026-11-07T23:45:07Z
+attempt-269.npz n=1000 cap10k mean=   64.723 se= 0.8702 mean_len=    976.5 cens@30k=0.000
+=== seaquest: 1 new  2026-11-08T00:15:15Z
+attempt-272.npz n=1000 cap10k mean=   47.176 se= 0.7457 mean_len=   1820.6 cens@30k=0.000
+=== asterix: 1 new  2026-11-08T00:15:28Z
+attempt-273.npz n=1000 cap10k mean=   56.588 se= 0.9636 mean_len=    937.4 cens@30k=0.000
+=== breakout: 1 new  2026-11-08T00:45:36Z
+attempt-275.npz n=1000 cap10k mean=  436.359 se= 6.1137 mean_len=  14423.4 cens@30k=0.182
+=== asterix: 1 new  2026-11-08T00:46:14Z
+attempt-274.npz n=1000 cap10k mean=   38.570 se= 0.8423 mean_len=    733.5 cens@30k=0.000
+=== breakout: 1 new  2026-11-08T01:16:21Z
+attempt-277.npz n=1000 cap10k mean=  467.019 se= 6.6658 mean_len=  13784.4 cens@30k=0.160
+=== seaquest: 2 new  2026-11-08T01:16:58Z
+attempt-276.npz n=1000 cap10k mean=   60.452 se= 1.2604 mean_len=   1568.6 cens@30k=0.000
+attempt-278.npz n=1000 cap10k mean=   31.830 se= 0.9054 mean_len=   1001.4 cens@30k=0.000
+=== seaquest: 1 new  2026-11-08T01:47:16Z
+attempt-280.npz n=1000 cap10k mean=   14.562 se= 0.4379 mean_len=    789.9 cens@30k=0.000
+=== asterix: 1 new  2026-11-08T01:47:26Z
+attempt-279.npz n=1000 cap10k mean=   38.583 se= 0.7944 mean_len=    786.0 cens@30k=0.000
+=== breakout: 1 new  2026-11-08T02:17:35Z
+attempt-281.npz n=1000 cap10k mean=  494.654 se= 4.8004 mean_len=  20886.5 cens@30k=0.458
+=== asterix: 1 new  2026-11-08T02:18:30Z
+attempt-282.npz n=1000 cap10k mean=   72.567 se= 1.2464 mean_len=   1048.4 cens@30k=0.000
+=== breakout: 1 new  2026-11-08T02:48:39Z
+attempt-285.npz n=1000 cap10k mean=  345.756 se= 6.1048 mean_len=  19818.1 cens@30k=0.429
+=== seaquest: 1 new  2026-11-08T02:49:28Z
+attempt-283.npz n=1000 cap10k mean=    5.163 se= 0.1909 mean_len=    264.8 cens@30k=0.000
+=== asterix: 1 new  2026-11-08T02:49:35Z
+attempt-284.npz n=1000 cap10k mean=   34.600 se= 0.8454 mean_len=    655.2 cens@30k=0.000
+=== seaquest: 1 new  2026-11-08T03:19:42Z
+attempt-287.npz n=1000 cap10k mean=   31.191 se= 0.8576 mean_len=   1298.9 cens@30k=0.000
+=== asterix: 1 new  2026-11-08T03:19:53Z
+attempt-286.npz n=1000 cap10k mean=   60.185 se= 0.9739 mean_len=    985.1 cens@30k=0.000
+=== breakout: 2 new  2026-11-08T03:50:01Z
+attempt-288.npz n=1000 cap10k mean=  456.829 se= 5.1856 mean_len=  18748.9 cens@30k=0.368
+attempt-290.npz n=1000 cap10k mean=  522.433 se= 8.8365 mean_len=  11057.3 cens@30k=0.075
+=== asterix: 1 new  2026-11-08T03:51:16Z
+attempt-289.npz n=1000 cap10k mean=   44.001 se= 0.9227 mean_len=    756.9 cens@30k=0.000
+=== seaquest: 1 new  2026-11-08T04:21:24Z
+attempt-291.npz n=1000 cap10k mean=   29.702 se= 0.7704 mean_len=   1300.8 cens@30k=0.000
+=== asterix: 1 new  2026-11-08T04:21:34Z
+attempt-292.npz n=1000 cap10k mean=   57.608 se= 1.1415 mean_len=    916.1 cens@30k=0.000
+=== breakout: 1 new  2026-11-08T04:51:42Z
+attempt-293.npz n=1000 cap10k mean=  505.306 se= 7.7673 mean_len=  13032.2 cens@30k=0.138
+=== seaquest: 1 new  2026-11-08T04:52:17Z
+attempt-294.npz n=1000 cap10k mean=   22.537 se= 0.6668 mean_len=    979.4 cens@30k=0.000
+=== seaquest: 1 new  2026-11-08T05:22:26Z
+attempt-295.npz n=1000 cap10k mean=   18.631 se= 0.5670 mean_len=    706.5 cens@30k=0.000
+=== asterix: 1 new  2026-11-08T05:22:35Z
+attempt-296.npz n=1000 cap10k mean=  102.226 se= 2.2877 mean_len=   1226.1 cens@30k=0.000
+=== breakout: 2 new  2026-11-08T05:52:43Z
+attempt-297.npz n=1000 cap10k mean=  470.399 se= 9.4168 mean_len=   8008.4 cens@30k=0.020
+attempt-298.npz n=1000 cap10k mean=  421.602 se= 5.5455 mean_len=  15645.5 cens@30k=0.239
+=== seaquest: 1 new  2026-11-08T05:53:46Z
+attempt-299.npz n=1000 cap10k mean=   11.494 se= 0.4594 mean_len=    620.3 cens@30k=0.000
+=== asterix: 1 new  2026-11-08T06:23:54Z
+attempt-300.npz n=1000 cap10k mean=   68.266 se= 1.0480 mean_len=   1073.2 cens@30k=0.000
+final pass done 2026-11-08T06:24:02Z

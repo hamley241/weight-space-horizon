@@ -1,0 +1,37 @@
+{"type":"thread.started","thread_id":"01a1ae2b-18c7-7301-a4b9-bfe2862ff324"}
+{"type":"item.completed","item":{"id":"item_0","type":"error","message":"Code Mode is unavailable because code-mode host is disabled. Code mode will fail closed; enable `features.code_mode_host` and install `codex-code-mode-host`."}}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_1","type":"reasoning","text":"**Choosing a dodge strategy**\n**Designing fixed-column dodge**\n**Allocating hazard-check units**"}}
+{"type":"item.completed","item":{"id":"item_2","type":"reasoning","text":"**Designing hidden-layer capacity**\n**Refining hidden-layer splits**\n**Testing row encodings**"}}
+{"type":"item.completed","item":{"id":"item_3","type":"reasoning","text":"**Allocating hidden-layer units**\n**Designing gold proximity signals**\n**Tuning gold row signals**"}}
+{"type":"item.completed","item":{"id":"item_4","type":"reasoning","text":"**Tuning opposing gold units**\n**Balancing action logits**\n**Adding row-specific h2 gates**"}}
+{"type":"error","message":"Reconnecting... 2/5 (stream disconnected before completion: idle timeout waiting for websocket)"}
+{"type":"error","message":"Reconnecting... 3/5 (stream disconnected before completion: IO error: Connection reset by peer (os error 54))"}
+{"type":"item.completed","item":{"id":"item_5","type":"reasoning","text":"**Balancing gate allocation**\n**Evaluating row encoding**\n**Weighing action choices**"}}
+{"type":"item.completed","item":{"id":"item_6","type":"reasoning","text":"**Encoding enemy-proximity gates**\n**Refining gold directional gates**\n**Setting vertical-only logits**"}}
+{"type":"item.completed","item":{"id":"item_7","type":"reasoning","text":"**Designing direction-sensitive weights**\n**Tuning hazard thresholds**\n**Weighting distant-row signals**"}}
+{"type":"error","message":"Reconnecting... 4/5 (stream disconnected before completion: IO error: Connection reset by peer (os error 54))"}
+{"type":"item.completed","item":{"id":"item_8","type":"reasoning","text":"**Mapping directional hazard weights**\n**Tuning hazard gate weights**\n**Counting row candidates**"}}
+{"type":"error","message":"Reconnecting... 5/5 (stream disconnected before completion: idle timeout waiting for websocket)"}
+{"type":"item.completed","item":{"id":"item_9","type":"reasoning","text":"**Calculating h2 aggregate weights**\n**Designing gold-trail eligibility**\n**Choosing symmetric trail weights**"}}
+{"type":"item.completed","item":{"id":"item_10","type":"error","message":"Falling back from WebSockets to HTTPS transport. stream disconnected before completion: idle timeout waiting for websocket"}}
+{"type":"item.completed","item":{"id":"item_11","type":"reasoning","text":"**Balancing trail weights**\n**Selecting trail weights**"}}
+{"type":"error","message":"Reconnecting... 1/5 (stream disconnected before completion: Transport error: network error: error decoding response body)"}
+{"type":"item.completed","item":{"id":"item_12","type":"reasoning","text":"**Tuning gold proximity**\n**Tuning gold distance weights**"}}
+{"type":"error","message":"Reconnecting... 2/5 (stream disconnected before completion: Transport error: network error: error decoding response body)"}
+{"type":"item.completed","item":{"id":"item_13","type":"reasoning","text":"**Tuning reward gates**\n**Refining boundary hazard handling**\n**Encoding collision windows**"}}
+{"type":"item.completed","item":{"id":"item_14","type":"reasoning","text":"**Calibrating danger scores**\n**Tuning hazard score weights**"}}
+{"type":"item.completed","item":{"id":"item_15","type":"reasoning","text":"**Choosing safe next move**\n**Tuning hazard weights**"}}
+{"type":"item.completed","item":{"id":"item_16","type":"reasoning","text":"**Tuning enemy dodge thresholds**\n**Grading enemy hazard severity**"}}
+{"type":"item.completed","item":{"id":"item_17","type":"reasoning","text":"**Refining nonlinear state gating**\n**Setting nonlinear gate thresholds**"}}
+{"type":"item.completed","item":{"id":"item_18","type":"reasoning","text":"**Tuning movement reward weights**\n**Refining danger thresholds**"}}
+{"type":"error","message":"Reconnecting... 3/5 (stream disconnected before completion: Transport error: network error: error decoding response body)"}
+{"type":"item.completed","item":{"id":"item_19","type":"reasoning","text":"**Tuning current-state thresholds**\n**Tuning hazard thresholds**"}}
+{"type":"error","message":"Reconnecting... 4/5 (stream disconnected before completion: Transport error: network error: error decoding response body)"}
+{"type":"item.completed","item":{"id":"item_20","type":"reasoning","text":"**Designing robust collector architecture**\n**Refining two-frame hazard checks**"}}
+{"type":"error","message":"Reconnecting... 5/5 (stream disconnected before completion: Transport error: network error: error decoding response body)"}
+{"type":"item.completed","item":{"id":"item_21","type":"reasoning","text":"**Checking hazard coverage**\n**Modeling enemy direction**"}}
+{"type":"item.completed","item":{"id":"item_22","type":"reasoning","text":"**Tuning player-position encoding**"}}
+{"type":"item.completed","item":{"id":"item_23","type":"reasoning","text":"**Tuning hazard-unit weights.**\n**Tuning center-bias weights.**"}}
+{"type":"error","message":"stream disconnected before completion: Transport error: network error: error decoding response body"}
+{"type":"turn.failed","error":{"message":"stream disconnected before completion: Transport error: network error: error decoding response body"}}

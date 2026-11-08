@@ -13,5 +13,11 @@ The third file in the template, the credential, is never committed.
 The prompts are the authors' byte-exact `message.txt` per game; they embed MinAtar source under
 GPL-3.0 and so are not redistributed here. Their SHA-256s are in the preregistration.
 
-Attempt records, parsed networks and per-episode scores land under `generation/attempts/` as the
-study runs. The driver is `generate.py`; the scorer is `score_networks.py`.
+**Results: [`RESULTS.md`](RESULTS.md).** The main run (300 attempts, n = 100 per game as locked in
+`FREEZE-N.md`) finished 2026-11-08. Attempt records, event streams, parsed networks and per-episode
+scores are in `attempts/main/` (pilot, excluded from inference, in `attempts/pilot/`); the analysis
+output of `analyze_generation.py` is in `reports/main/`; the alternative-reader sensitivity is in
+`reports/sensitivity_relaxed/` and `sensitivity/relaxed_plus/`; the scorer oracle and the action-level
+comparison are in `sensitivity/oracle/` and `sensitivity/action_level/`. The driver is `generate.py`;
+the scorer is `score_networks.py`. Absolute local paths in the records are replaced by `<study>`,
+`<repo>`, `<prompts>`, `<template>` and `<home>`.

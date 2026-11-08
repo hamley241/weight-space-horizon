@@ -1,0 +1,5 @@
+POST-HOC SENSITIVITY (not preregistered): relaxed reader where '+=', '-=', '*=' accept a list of the selected shape.
+attempt 13 (breakout): frozen-reader mean 0.908 -> relaxed-reader mean 396.034 (SE 5.845)
+attempt 102 (breakout): frozen-reader mean 0.000 -> relaxed-reader mean 144.557 (SE 4.539)
+attempt 19 (seaquest): frozen-reader mean 7.684 -> relaxed-reader mean 7.771 (SE 0.302)
+attempt 70 (seaquest): frozen-reader mean 8.643 -> relaxed-reader mean 70.631 (SE 1.516)
